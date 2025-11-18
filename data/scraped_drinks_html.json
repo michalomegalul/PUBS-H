@@ -1,0 +1,1208 @@
+{
+  "u_sadu": {
+    "id": "u_sadu",
+    "name": "u_sadu",
+    "drinks": [
+      {
+        "name": "Bílé",
+        "price": 75,
+        "volume": "0.15l",
+        "type": "other"
+      },
+      {
+        "name": "Červené",
+        "price": 75,
+        "volume": "0.15l",
+        "type": "other"
+      },
+      {
+        "name": "Rose Frankovka",
+        "price": 75,
+        "volume": "0.15l",
+        "type": "other"
+      },
+      {
+        "name": "Sauvignon",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Rulandské šedé",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Modrý portugal",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Barone Nero/veneto",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Bohemia Sekt Demi",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Bohemia Sekt Brut",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Moet Chandon Brut Imperiál",
+        "price": 1690,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Prosecco",
+        "price": 450,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Prosecco",
+        "price": 60,
+        "volume": "0.1l",
+        "type": "other"
+      },
+      {
+        "name": "GOLD OF MAURITIUS",
+        "price": 169,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "DON PAPA (PHILLIPPINES)",
+        "price": 169,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "DIPLOMÁTICO RESERVA EXLUSIVA",
+        "price": 169,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "DIPLOMÁTICO MANTUANO",
+        "price": 169,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "BUCANERO RON 7 YO (DOMINICANO)",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "KRAKEN BLACK SPICED",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "HAVANA CLUB 3 ANEJO",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "BEEFEATR PINK LONDON DRY GIN",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "BUSHMILLS IRISH WHISKEY",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "GLENFIDDICH 12YO SCOTCH SINGLE MALT",
+        "price": 149,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Porto Sandeman",
+        "price": 79,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Tuzemák",
+        "price": 69,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Griotte",
+        "price": 69,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Vaječný koňak",
+        "price": 69,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Zelená",
+        "price": 69,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Becherovka",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Fernet Stock",
+        "price": 69,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Fernet Stock Citrus",
+        "price": 69,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Jägermeister",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Vodka",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Hildprandt ovocná pálenka - slivovice",
+        "price": 149,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Hildprandt ovocná pálenka - hruškovice",
+        "price": 149,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Hildprandt ovocná pálenka - malinovice",
+        "price": 149,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Hildprandt ovocná pálenka - višňovice",
+        "price": 149,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Baileys",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Absinth",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Jim Beam",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Tullamore Dew",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Jameson",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel’s",
+        "price": 119,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Becherovka Lemond",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Tequila Silver",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Tequila Gold",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Beefeater Gin",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Captain Morgan",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Diplomático Ron (12 let)",
+        "price": 169,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Bucanero Ron (7 let)",
+        "price": 99,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "TOMA Juice jahoda",
+        "price": 55,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "točená",
+        "price": 75,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "točená",
+        "price": 75,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "točená",
+        "price": 75,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "točená",
+        "price": 75,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Pepsi Cola light",
+        "price": 55,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Tonic",
+        "price": 55,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Tomatový džus",
+        "price": 55,
+        "volume": "0.2l",
+        "type": "other"
+      },
+      {
+        "name": "Mattoni",
+        "price": 55,
+        "volume": "0.33l",
+        "type": "other"
+      },
+      {
+        "name": "neperlivá",
+        "price": 55,
+        "volume": "0.33l",
+        "type": "other"
+      },
+      {
+        "name": "Red Bull",
+        "price": 85,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Royal Crown Cola",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Espresso",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Vídeňská",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Cappuccino",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Latté",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Alžírská",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Irská",
+        "price": 79,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Černý",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Earl Grey",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Assam",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Zelený",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Ovocný",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Šípkový",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Čaj z čerstvé máty",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Zázvorový čaj s mátou a medem",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Horká čokoláda",
+        "price": 59,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Horká hruška",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Svařené víno",
+        "price": 89,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Grog, citron",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Vinohrady, Žižkov",
+        "price": 39,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Nové město, Josefov, Karlín, Holešovice, Libeň, Střížkov, Vysočany, Hrdlořezy, Malešice, Strašnice, Michle, Nusle, Vyšehrad, Vršovice",
+        "price": 79,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "území Hlavního města Prahy mimo městské části výše uvedené",
+        "price": 199,
+        "volume": null,
+        "type": "other"
+      }
+    ]
+  },
+  "pub_na_plechu": {
+    "id": "pub_na_plechu",
+    "name": "pub_na_plechu",
+    "drinks": [
+      {
+        "name": "Tankový Budvar 33 světlý ležák",
+        "price": 53,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "\"šnyt\" 0,3l",
+        "price": 53,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "\"mlíko\" 0,3l",
+        "price": 53,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "\"hladinka\" 0,5l",
+        "price": 63,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Řezané tankový Budvar 33",
+        "price": 53,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "Řezané tankový Budvar 33  0,5l",
+        "price": 63,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Budvar Tmavý ležák  0,3l",
+        "price": 53,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "Budvar Tmavý ležák  0,5l",
+        "price": 63,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Pivo ve spolupráci s CRAFT PIVOVARY 0,4l",
+        "price": 69,
+        "volume": "0.4l",
+        "type": "other"
+      },
+      {
+        "name": "Pilsner Urquell světlý ležák 0,5l",
+        "price": 69,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Pilsner Urquell světlý ležák 0,3l",
+        "price": 59,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "nabídky  0,5l",
+        "price": 58,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Budvar světlý nealkoholický 0,5l",
+        "price": 58,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Frisco cider 0,4l",
+        "price": 64,
+        "volume": "0.4l",
+        "type": "other"
+      },
+      {
+        "name": "Bílé víno 0,15l",
+        "price": 65,
+        "volume": "0.15l",
+        "type": "other"
+      },
+      {
+        "name": "Červené víno 0,15l",
+        "price": 65,
+        "volume": "0.15l",
+        "type": "other"
+      },
+      {
+        "name": "Prosecco 0,1l",
+        "price": 65,
+        "volume": "0.1l",
+        "type": "other"
+      },
+      {
+        "name": "(nižší zlatavá barva, svěží ovocná vůně s decentními tóny mandlí)",
+        "price": 389,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(zlatavá barva, kořenitá vůně připomínající tropické ovoce a koření)",
+        "price": 399,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(žlutozlatá barva, jemná opojná vůně s nádechem rozkvetlých růží, sušených meruněk, kandovaného ovoce, oříšků a medu)",
+        "price": 419,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(Jemné víno žlutozlatá barva, pikantní kořenité aroma s nádechem muškátového oříšku, čajové růže a kandovaného ovoce)",
+        "price": 449,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(Ovocné aroma s tóny angreštu a lipového květu, šťavnatou chuť broskve s citrusových plodů doplňuje svěží jemná kyselinka)",
+        "price": 449,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(granátová barva s fialovými odstíny, mimořádně plná a bohatá chuť)",
+        "price": 389,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(ovocně kořenitá vůně s tóny bobulového ovoce)",
+        "price": 389,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(Moravské zemské suché červené víno s ovocně sladkým aroma)",
+        "price": 419,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(tmavá, intenzivně granátově červená barva, vůně peckovitého ovoce s tóny borůvek)Sed ut perspiciatis unde omnis",
+        "price": 439,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "(nádherně rubínová barva se svěžími ovocnými tóny, Bohatá chuť)Sed ut perspiciatis unde omnis",
+        "price": 799,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "I am prosecco",
+        "price": 409,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Moët & Chandon Impérial",
+        "price": 1990,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Hruškovica Žufánek",
+        "price": 80,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Višňovka Žufánek",
+        "price": 75,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Ořechovka Žufánek",
+        "price": 80,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Slivovica Žufánek",
+        "price": 80,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Borovička Žufánek",
+        "price": 80,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Meruňkovica Žufánek",
+        "price": 80,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Baron Hildprant Malina/Třešeň",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Fernet Stock Original / Citrus",
+        "price": 65,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Becherovka",
+        "price": 65,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Božkov Peprmint",
+        "price": 60,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jägermeister",
+        "price": 75,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Baileys Original",
+        "price": 70,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Finlandia",
+        "price": 65,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Finlandia Cucumber & Mint",
+        "price": 65,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Finlandia Wildberry & Rose",
+        "price": 65,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Pravda",
+        "price": 95,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Babička",
+        "price": 120,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Grey Goose",
+        "price": 160,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Božkov Republica Exclusive",
+        "price": 65,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Pampero Blanco",
+        "price": 65,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Captain Morgan Spiced Gold",
+        "price": 70,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Bucanero Elixír",
+        "price": 80,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Legendario Elixír",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Pampero Aniversario",
+        "price": 90,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "El Dorado 12 y.o.",
+        "price": 95,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Diplomatico Reserva Exclusiva 12 y.o.",
+        "price": 135,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Plantation XO 20th",
+        "price": 145,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Zacapa 23 y.o.",
+        "price": 155,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Tequila El Jimador Reposado",
+        "price": 85,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Tequila El Jimador Blanco",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Gordon's Dry Gin",
+        "price": 70,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Gordon's Premium Pink",
+        "price": 70,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Ibalgin",
+        "price": 70,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Bombay Sapphire",
+        "price": 80,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "OMG Žufánek",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Hendrick's",
+        "price": 105,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's",
+        "price": 85,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's Honey",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's Fire",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's Apple",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Tullamore D.E.W.",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Chivas Regal 12 y.o.",
+        "price": 105,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Johnnie Walker Red Label",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's Gentleman",
+        "price": 100,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Johnnie Walker Black Label",
+        "price": 105,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's Single Barrel",
+        "price": 125,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Marker's Mark Bourbon",
+        "price": 125,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "BenRiach 10 y.o.",
+        "price": 140,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Nobushi Japanese Whisky",
+        "price": 160,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Metaxa 5*",
+        "price": 80,
+        "volume": "0.04l",
+        "type": "other"
+      },
+      {
+        "name": "Martel V.S.O.P.",
+        "price": 150,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's, ginger beer, limetka",
+        "price": 130,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "2x Jack Daniel's, ginger beer, limetka",
+        "price": 195,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "3x Jack Daniel's, ginger beer, limetka",
+        "price": 270,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Prosecco, černé pivo, karamelový sirup",
+        "price": 120,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Rum spiced, zázvorové pivo, limetka",
+        "price": 150,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Gin, tonik, limetka",
+        "price": 130,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "prosecco, aperol, soda",
+        "price": 135,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "rum, limety, máta, třtinový cukr, limetkový sirup, soda, ovoce",
+        "price": 145,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "rum, cola, limetka",
+        "price": 130,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's, triple sec, limetový sirup, citronáda",
+        "price": 150,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Jack Daniel's Fire, jablečný džus, citron",
+        "price": 140,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "vodka, rum, gin, tequila, triple sec, limetový sirup, cola",
+        "price": 160,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Maxi kýbl Cuba Libre",
+        "price": 790,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Náš ledový čaj 0,5l",
+        "price": 65,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Náš ledový čaj 1l",
+        "price": 130,
+        "volume": "1.0l",
+        "type": "other"
+      },
+      {
+        "name": "citronová, passion fruit, malina s bazalkou",
+        "price": 65,
+        "volume": "0.3l",
+        "type": "other"
+      },
+      {
+        "name": "Coca Cola 0,33l",
+        "price": 55,
+        "volume": "0.33l",
+        "type": "other"
+      },
+      {
+        "name": "Fanta 0,33l",
+        "price": 55,
+        "volume": "0.33l",
+        "type": "other"
+      },
+      {
+        "name": "Sprite 0,33l",
+        "price": 55,
+        "volume": "0.33l",
+        "type": "other"
+      },
+      {
+        "name": "Tonic 0,25l",
+        "price": 55,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Tonic Ginger 0,25l",
+        "price": 55,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Tonic Bitter Rose 0,25l",
+        "price": 55,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Voda neperlivá 0,25l",
+        "price": 45,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Voda jemně perlivá 0,25l",
+        "price": 45,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "Red Bull 0,25l",
+        "price": 75,
+        "volume": "0.25l",
+        "type": "other"
+      },
+      {
+        "name": "pomeranč, jablko, multivitamin, jahoda",
+        "price": 45,
+        "volume": "0.2l",
+        "type": "other"
+      },
+      {
+        "name": "s plátkem citronu a ledem",
+        "price": 55,
+        "volume": "1.0l",
+        "type": "other"
+      },
+      {
+        "name": "Ristretto",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Espresso",
+        "price": 55,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Double Espresso-Doppio",
+        "price": 85,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Espresso macchiato",
+        "price": 59,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Cappuccino",
+        "price": 64,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Caffé latte macchiato",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Flat White",
+        "price": 89,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Espresso Tonic",
+        "price": 69,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "černý, zelený, ovocný",
+        "price": 64,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Svařené víno",
+        "price": 75,
+        "volume": null,
+        "type": "other"
+      }
+    ]
+  }
+}

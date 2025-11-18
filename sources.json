@@ -1,0 +1,14 @@
+{
+  "planeta_zizkov": {
+    "type": "pdf",
+    "menu_url": "https://planetazizkov.cz/wp-content/uploads/2024/02/Planeta-CZ-menu-NOVE-CENY-2024.pdf"
+  },
+  "u_sadu": {
+    "type": "html",
+    "menu_url": "https://www.usadu.cz/piti/napojovy-listek"
+  },
+  "pub_na_plechu": {
+    "type": "html",
+    "menu_url": "https://www.pubnaplech.cz/napojovy-listek"
+  }
+}

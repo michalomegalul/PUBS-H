@@ -1,0 +1,302 @@
+{
+  "planeta_zizkov": {
+    "id": "planeta_zizkov",
+    "name": "planeta_zizkov",
+    "drinks": [
+      {
+        "name": "Pilsner Urquell 12°",
+        "price": 69,
+        "volume": "0.5l",
+        "type": "beer"
+      },
+      {
+        "name": "Kozel 11°",
+        "price": 55,
+        "volume": "0.5l",
+        "type": "beer"
+      },
+      {
+        "name": "Kozel tmavý 10°",
+        "price": 58,
+        "volume": "0.5l",
+        "type": "beer"
+      },
+      {
+        "name": "Cider Frisco",
+        "price": 69,
+        "volume": "0.4l",
+        "type": "other"
+      },
+      {
+        "name": "Řezaný Pilsner",
+        "price": 65,
+        "volume": "0.5l",
+        "type": "beer"
+      },
+      {
+        "name": "Řezaný Kozel",
+        "price": 56,
+        "volume": "0.5l",
+        "type": "beer"
+      },
+      {
+        "name": "Birell Pomelo-grep",
+        "price": 57,
+        "volume": "0.5l",
+        "type": "beer"
+      },
+      {
+        "name": "Nealko lahvový Birell",
+        "price": 43,
+        "volume": "0.33l",
+        "type": "beer"
+      },
+      {
+        "name": "Rozlévané červené nebo bílé",
+        "price": 33,
+        "volume": "0.1l",
+        "type": "other"
+      },
+      {
+        "name": "Láhev",
+        "price": 285,
+        "volume": "0.7l",
+        "type": "other"
+      },
+      {
+        "name": "Přívlastková vína",
+        "price": 399,
+        "volume": "0.7l",
+        "type": "other"
+      },
+      {
+        "name": "Prosecco",
+        "price": 99,
+        "volume": "0.2l",
+        "type": "other"
+      },
+      {
+        "name": "Prosecco",
+        "price": 310,
+        "volume": "0.75l",
+        "type": "other"
+      },
+      {
+        "name": "Sekt Bohemia",
+        "price": 290,
+        "volume": "0.75l",
+        "type": "wine"
+      },
+      {
+        "name": "Slivovice Golem 45/",
+        "price": 89,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Gin Dynybyl 30/",
+        "price": 59,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Gin Gordon's 40/",
+        "price": 79,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Gin Roku 55/",
+        "price": 109,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Gin Pearson’s (NEALKO) 45/",
+        "price": 89,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Tequila Blanco, Reposado 45/",
+        "price": 89,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Rum Republica Exclusive 35/",
+        "price": 69,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Rum Republica Reserva 40/",
+        "price": 79,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Rum Republica Espresso 35/",
+        "price": 69,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Serum Elixir 50/",
+        "price": 99,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Cuba Libre (světlý rum, limetová šťáva, cola)",
+        "price": 119,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Mojito (světlý rum Havana, limetová šťáva, cukr, soda, máta)",
+        "price": 139,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Gin Tonic basic (gin Dynybyl, tonic, citron)",
+        "price": 99,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Gin Tonic Roku (gin Roku, tonic Fentimans, rozmarýn, barevný pepř)",
+        "price": 189,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Beton (Becherovka, tonic, citronová šťáva)",
+        "price": 99,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Black Russian (vodka, Kahlúa)",
+        "price": 109,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Aperol Spritz (prosecco, Aperol, soda)",
+        "price": 119,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Amundsen&Soda (vodka Amundsen, soda)",
+        "price": 99,
+        "volume": null,
+        "type": "spirit"
+      },
+      {
+        "name": "Jim Beam&Cola (Jim Beam, cola)",
+        "price": 109,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Morgan&Cola (Captain Morgan, cola)",
+        "price": 109,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Tony Fot-li (vermut Fot-li, tonic)",
+        "price": 99,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Kofola",
+        "price": 25,
+        "volume": "0.2l",
+        "type": "other"
+      },
+      {
+        "name": "Coca cola, Zero, Fanta, Sprite",
+        "price": 49,
+        "volume": "0.33l",
+        "type": "soft"
+      },
+      {
+        "name": "Tonic, Ginger ale",
+        "price": 51,
+        "volume": "0.25l",
+        "type": "beer"
+      },
+      {
+        "name": "Juice JUMEX – příchutě dle aktuální nabídky",
+        "price": 51,
+        "volume": "0.335l",
+        "type": "other"
+      },
+      {
+        "name": "Mattoni jemně perlivá, neperlivá",
+        "price": 45,
+        "volume": "0.33l",
+        "type": "soft"
+      },
+      {
+        "name": "Domácí citronáda s mátou",
+        "price": 85,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Domácí zázvorová limonáda",
+        "price": 85,
+        "volume": "0.5l",
+        "type": "soft"
+      },
+      {
+        "name": "Domácí grepomerančáda",
+        "price": 85,
+        "volume": "0.5l",
+        "type": "other"
+      },
+      {
+        "name": "Energetický nápoj (Red Bull)",
+        "price": 85,
+        "volume": "0.25l",
+        "type": "wine"
+      },
+      {
+        "name": "Espresso",
+        "price": 54,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Čaj (dle nabídky)",
+        "price": 49,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Čerstvý čaj (máta nebo zázvor)",
+        "price": 85,
+        "volume": null,
+        "type": "soft"
+      },
+      {
+        "name": "Grog",
+        "price": 59,
+        "volume": null,
+        "type": "other"
+      },
+      {
+        "name": "Svařák z červeného nebo bílého vína",
+        "price": 64,
+        "volume": "0.2l",
+        "type": "other"
+      }
+    ]
+  }
+}
